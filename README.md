@@ -13,6 +13,25 @@ ways at the end are for the viewer to choose between, one tap, and episode 2
 starts from that choice tomorrow. Board the Lark, or refund the dead: both
 cost Pru the window she has kept for eleven years.
 
+## Episode notes
+
+- Beat 1 — the empty post: eleven years without a queue, then a boy
+  arrives holding 217 tickets for a ferry retired before he was born.
+- Beat 2 — the rule bent kindly: the Lark is still listed every
+  Tuesday, so Pru pays the whole biscuit-tin float (412.60) and
+  stamps every ticket PAID, including next Tuesday's.
+- Beat 3 — the reversal: at 9:11 the harbourmaster rings. The Lark
+  is coming in, and the refund that needed a sailing may have just
+  bought one.
+- The choice is symmetric on purpose. A (board the Lark) costs Pru
+  the window by abandoning it; B (refund the dead) costs her the
+  window by opening it at last to the crew it was kept for. Neither
+  option lets her keep eleven quiet years and also answer the bell.
+- The entry text in `main.py` is reproduced verbatim from the
+  exchange (899 characters, inside the 1,000-character gate),
+  including the Viewer's closing line and score. This README only
+  annotates it; the program's output is unchanged by these notes.
+
 ## Run it
 
 ```sh
