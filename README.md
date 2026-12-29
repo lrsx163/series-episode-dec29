@@ -10,7 +10,8 @@ refund window nobody visits, pays out her whole biscuit-tin float on 217
 tickets for a retired ferry - then the ferry comes in. The entry text is the
 series-so-far returned by the real exchange that started the series; the two
 ways at the end are for the viewer to choose between, one tap, and episode 2
-starts from that choice tomorrow.
+starts from that choice tomorrow. Board the Lark, or refund the dead: both
+cost Pru the window she has kept for eleven years.
 
 ## Run it
 
